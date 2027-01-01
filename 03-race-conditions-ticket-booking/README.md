@@ -1,4 +1,4 @@
-# Case 03 — Race Conditions in a Ticket Booking Workflow
+# Case 01 — Race Conditions in a Ticket Booking Workflow
 
 ## Overview
 
